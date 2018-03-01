@@ -68,6 +68,6 @@ Done - задача выполнена и протестирована.
 
 MVP:
 
-![General MVP model](https://www.dropbox.com/sh/mql091dhj1819ak/AADhnYCfaBvYWwJm8sjguNkca?dl=0/mvp.png)
+![General MVP model](https://github.com/moevm/gui-1h2018-06/blob/master/overview/mvp.png)
 
-![Model](https://www.dropbox.com/s/m6xtz5qvel84k9k/model.png?dl=0)
+![Structure](https://github.com/moevm/gui-1h2018-06/blob/master/overview/structure.png)
