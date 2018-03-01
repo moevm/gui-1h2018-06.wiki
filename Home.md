@@ -1,6 +1,6 @@
 # Todolist GUI project
 
-[Ссылка на проект todolist к которому делаем интерфейс](https://github.com/gammons/todolist)
+[Ссылка на проект todolist к которому делаем графический клиент](https://github.com/gammons/todolist)
 
 ## Участники:
 * Допира Валерия (valeriefuerte);
