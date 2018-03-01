@@ -53,4 +53,4 @@ todolist - консольное приложение, на языке Go, реа
 
 ## Архитектура проекта:
 
-MVP.
+MVP:![General MVP model](https://www.dropbox.com/sh/mql091dhj1819ak/AADhnYCfaBvYWwJm8sjguNkca?dl=0/mvp.png)
